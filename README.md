@@ -56,8 +56,6 @@ curl -fsSL https://raw.githubusercontent.com/salitis777/SS/main/activated.sh | b
 
 Исходный проект: [ohyeah521/Surveillance-Station](https://github.com/ohyeah521/Surveillance-Station).
 
-При распространении производных материалов сохраняйте исходные уведомления об авторстве и соблюдайте условия лицензии, указанной авторами в репозитории. Права на Synology DSM и Surveillance Station принадлежат их правообладателям.
-
 ## Вопросы и сообщения об ошибках
 
 В обращении приложите версии DSM и Surveillance Station, модель устройства и обезличенный фрагмент журнала. Не прикладывайте конфигурации с секретами или персональными данными.
