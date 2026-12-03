@@ -1,6 +1,6 @@
 # Surveillance Station — исследовательский форк
 
-Этот репозиторий является форком проекта [ohyeah521/Surveillance-Station](https://github.com/ohyeah521/Surveillance-Station).
+Этот репозиторий является форком проекта.
 
 ## Назначение
 
